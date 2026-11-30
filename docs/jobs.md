@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, BLD IULIU MANIU, NR.6F, CLĂDIREA 6.1, ET.3-4 |
 | Website | [https://www.lseg.com](https://www.lseg.com) |
 | Careers | [https://www.lseg.com/en/careers](https://www.lseg.com/en/careers) |
-| Last Scraped | 2026-11-28 |
+| Last Scraped | 2026-11-30 |
 
-## Current Job Listings (51)
+## Current Job Listings (50)
 
-_Generated: 2026-11-28T15:20:11.262Z_
+_Generated: 2026-11-30T18:53:05.698Z_
 
 ### Senior Software Developer (DotNet)
 
@@ -230,14 +230,6 @@ _Generated: 2026-11-28T15:20:11.262Z_
 - **Work Mode:** hybrid
 - **Location:** Bucharest, România
 - **Tags:** risk
-- **Status:** scraped
-
-### Senior Development Manager, Technology
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-BLR-Divyasree-Technopolis/Senior-Development-Manager--Technology_R0123803-1](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-BLR-Divyasree-Technopolis/Senior-Development-Manager--Technology_R0123803-1)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** engineering
 - **Status:** scraped
 
 ### Senior Manager, Business Information Security
