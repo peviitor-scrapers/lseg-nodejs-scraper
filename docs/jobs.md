@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, BLD IULIU MANIU, NR.6F, CLĂDIREA 6.1, ET.3-4 |
 | Website | [https://www.lseg.com](https://www.lseg.com) |
 | Careers | [https://www.lseg.com/en/careers](https://www.lseg.com/en/careers) |
-| Last Scraped | 2026-11-30 |
+| Last Scraped | 2026-12-04 |
 
-## Current Job Listings (50)
+## Current Job Listings (47)
 
-_Generated: 2026-11-30T18:53:05.698Z_
+_Generated: 2026-12-04T14:36:34.759Z_
 
 ### Senior Software Developer (DotNet)
 
@@ -48,6 +48,38 @@ _Generated: 2026-11-30T18:53:05.698Z_
 - **Tags:** engineering
 - **Status:** scraped
 
+### Software Engineer (Full-Stack Angular)
+
+- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Software-Engineer--Full-Stack-Angular-_R0125126](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Software-Engineer--Full-Stack-Angular-_R0125126)
+- **Work Mode:** hybrid
+- **Location:** Bucharest, România
+- **Tags:** engineering
+- **Status:** scraped
+
+### Principal Software Engineer
+
+- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Principal-Software-Engineer_R0125675](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Principal-Software-Engineer_R0125675)
+- **Work Mode:** hybrid
+- **Location:** Bucharest, România
+- **Tags:** engineering
+- **Status:** scraped
+
+### Lead Software Engineer
+
+- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Lead-Software-Engineer_R0125706](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Lead-Software-Engineer_R0125706)
+- **Work Mode:** hybrid
+- **Location:** Bucharest, România
+- **Tags:** engineering
+- **Status:** scraped
+
+### Specialist - AlphaDesk
+
+- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Cluj---21-Decembrie-1989-Boulevard/Specialist---AlphaDesk_R0125368](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Cluj---21-Decembrie-1989-Boulevard/Specialist---AlphaDesk_R0125368)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** operations
+- **Status:** scraped
+
 ### CDSClear Java Software Development Engineer in Test
 
 - **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/CDSClear-Web-Quality-Assurance-Engineer_R0121354-1](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/CDSClear-Web-Quality-Assurance-Engineer_R0121354-1)
@@ -64,25 +96,9 @@ _Generated: 2026-11-30T18:53:05.698Z_
 - **Tags:** engineering
 - **Status:** scraped
 
-### Lead Software Engineer
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Lead-Software-Engineer_R0125706](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Lead-Software-Engineer_R0125706)
-- **Work Mode:** hybrid
-- **Location:** Bucharest, România
-- **Tags:** engineering
-- **Status:** scraped
-
 ### Senior Full Stack Engineer
 
 - **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Full-Stack-Engineer_R0125676](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Full-Stack-Engineer_R0125676)
-- **Work Mode:** hybrid
-- **Location:** Bucharest, România
-- **Tags:** engineering
-- **Status:** scraped
-
-### Principal Software Engineer
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Principal-Software-Engineer_R0125675](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Principal-Software-Engineer_R0125675)
 - **Work Mode:** hybrid
 - **Location:** Bucharest, România
 - **Tags:** engineering
@@ -93,22 +109,6 @@ _Generated: 2026-11-30T18:53:05.698Z_
 - **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Senior-Devops-Engineer_R0124414](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Senior-Devops-Engineer_R0124414)
 - **Work Mode:** hybrid
 - **Location:** România
-- **Tags:** engineering
-- **Status:** scraped
-
-### Frontend Engineer
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Frontend-Engineer_R0123248](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Frontend-Engineer_R0123248)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** engineering
-- **Status:** scraped
-
-### Software Engineer (Full-Stack Angular)
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Software-Engineer--Full-Stack-Angular-_R0125126](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Software-Engineer--Full-Stack-Angular-_R0125126)
-- **Work Mode:** hybrid
-- **Location:** Bucharest, România
 - **Tags:** engineering
 - **Status:** scraped
 
@@ -224,14 +224,6 @@ _Generated: 2026-11-30T18:53:05.698Z_
 - **Tags:** engineering
 - **Status:** scraped
 
-### Senior Manager - Technology Risk
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Manager---Technology-Risk_R0123388](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Manager---Technology-Risk_R0123388)
-- **Work Mode:** hybrid
-- **Location:** Bucharest, România
-- **Tags:** risk
-- **Status:** scraped
-
 ### Senior Manager, Business Information Security
 
 - **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/London-United-Kingdom/Senior-Manager--Business-Information-Security_R0124071](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/London-United-Kingdom/Senior-Manager--Business-Information-Security_R0124071)
@@ -275,14 +267,6 @@ _Generated: 2026-11-30T18:53:05.698Z_
 ### Lead DevOps Engineer
 
 - **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Lead-DevOps-Engineer_R0123233](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Lead-DevOps-Engineer_R0123233)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** engineering
-- **Status:** scraped
-
-### Senior Security Specialist
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-BLR-Divyasree-Technopolis/Senior-Security-Specialist_R0122006](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-BLR-Divyasree-Technopolis/Senior-Security-Specialist_R0122006)
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** engineering
@@ -371,14 +355,6 @@ _Generated: 2026-11-30T18:53:05.698Z_
 ### Senior Manager, AI Productivity
 
 - **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Senior-Manager--AI-Productivity_R0117854-1](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Senior-Manager--AI-Productivity_R0117854-1)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** engineering
-- **Status:** scraped
-
-### Lead Software & Platform Engineering
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Lead-Software---Platform-Engineering_R0120455-1](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Lead-Software---Platform-Engineering_R0120455-1)
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** engineering
