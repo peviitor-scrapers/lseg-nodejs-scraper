@@ -1,4 +1,5 @@
 import fetch from "node-fetch";
+import { fetchWithRetry } from "./retry.js";
 import fs from "fs";
 import { fileURLToPath } from "url";
 import { validateAndGetCompany } from "./company.js";
@@ -72,7 +73,7 @@ async function fetchJobsPage(pageNum) {
     searchText: ""
   };
 
-  const res = await fetch(url, {
+  const res = await fetchWithRetry(url, {
     method: "POST",
     headers: {
       "User-Agent": "job_seeker_ro_spider",
