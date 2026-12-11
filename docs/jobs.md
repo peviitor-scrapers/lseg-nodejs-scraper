@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, BLD IULIU MANIU, NR.6F, CLĂDIREA 6.1, ET.3-4 |
 | Website | [https://www.lseg.com](https://www.lseg.com) |
 | Careers | [https://www.lseg.com/en/careers](https://www.lseg.com/en/careers) |
-| Last Scraped | 2026-12-09 |
+| Last Scraped | 2026-12-11 |
 
-## Current Job Listings (46)
+## Current Job Listings (44)
 
-_Generated: 2026-12-09T20:25:49.256Z_
+_Generated: 2026-12-11T23:09:11.827Z_
 
 ### Senior Software Developer (DotNet)
 
@@ -45,6 +45,38 @@ _Generated: 2026-12-09T20:25:49.256Z_
 - **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Oracle-Engineer_R0114160-1](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Oracle-Engineer_R0114160-1)
 - **Work Mode:** hybrid
 - **Location:** Bucharest, România
+- **Tags:** engineering
+- **Status:** scraped
+
+### Senior Manager, Cyber Risk
+
+- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Manager--Cyber-Risk_R0125738](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Manager--Cyber-Risk_R0125738)
+- **Work Mode:** hybrid
+- **Location:** Bucharest, România
+- **Tags:** risk
+- **Status:** scraped
+
+### Lead Software Engineer
+
+- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Lead-Software-Engineer_R0125650](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Lead-Software-Engineer_R0125650)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** engineering
+- **Status:** scraped
+
+### Principal Software Engineer
+
+- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Principal-Software-Engineer_R0125646](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Principal-Software-Engineer_R0125646)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** engineering
+- **Status:** scraped
+
+### Senior Software Development Manager
+
+- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Senior-Software-Development-Manager_R0125643](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Senior-Software-Development-Manager_R0125643)
+- **Work Mode:** hybrid
+- **Location:** România
 - **Tags:** engineering
 - **Status:** scraped
 
@@ -104,14 +136,6 @@ _Generated: 2026-12-09T20:25:49.256Z_
 - **Tags:** engineering
 - **Status:** scraped
 
-### Principal Software Engineer
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Principal-Software-Engineer_R0125675](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Principal-Software-Engineer_R0125675)
-- **Work Mode:** hybrid
-- **Location:** Bucharest, România
-- **Tags:** engineering
-- **Status:** scraped
-
 ### Lead Software Engineer
 
 - **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Lead-Software-Engineer_R0125706](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Lead-Software-Engineer_R0125706)
@@ -126,22 +150,6 @@ _Generated: 2026-12-09T20:25:49.256Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** operations
-- **Status:** scraped
-
-### Senior Software Development Manager
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Software-Development-Manager_R0125742](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Software-Development-Manager_R0125742)
-- **Work Mode:** hybrid
-- **Location:** Bucharest, România
-- **Tags:** engineering
-- **Status:** scraped
-
-### Senior Full Stack Engineer
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Full-Stack-Engineer_R0125676](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Full-Stack-Engineer_R0125676)
-- **Work Mode:** hybrid
-- **Location:** Bucharest, România
-- **Tags:** engineering
 - **Status:** scraped
 
 ### Senior Devops Engineer
@@ -174,14 +182,6 @@ _Generated: 2026-12-09T20:25:49.256Z_
 - **Work Mode:** hybrid
 - **Location:** Bucharest, România
 - **Tags:** people
-- **Status:** scraped
-
-### Power Platform Developer
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-BLR-Divyasree-Technopolis/Power-Platform---AI-Solutions-Developer_R0123970](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-BLR-Divyasree-Technopolis/Power-Platform---AI-Solutions-Developer_R0123970)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** engineering
 - **Status:** scraped
 
 ### Senior Vulnerability Management Engineer
@@ -328,14 +328,6 @@ _Generated: 2026-12-09T20:25:49.256Z_
 - **Tags:** engineering
 - **Status:** scraped
 
-### Senior Software Engineer
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Senior-Software-Engineer_R0119527-1](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Senior-Software-Engineer_R0119527-1)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** engineering
-- **Status:** scraped
-
 ### Senior Data Engineer
 
 - **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Data-Engineer_R0122012](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Data-Engineer_R0122012)
@@ -358,14 +350,6 @@ _Generated: 2026-12-09T20:25:49.256Z_
 - **Work Mode:** hybrid
 - **Location:** Bucharest, România
 - **Tags:** risk
-- **Status:** scraped
-
-### Senior Software Engineer Regulatory News (AI/C\#/Java)
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Senior-Software-Engineer-Regulatory-News--AI-_R0120643-1](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Senior-Software-Engineer-Regulatory-News--AI-_R0120643-1)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** engineering
 - **Status:** scraped
 
 ### Senior Full Stack FinOps Engineer
