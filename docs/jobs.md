@@ -12,9 +12,9 @@
 | Careers | [https://www.lseg.com/en/careers](https://www.lseg.com/en/careers) |
 | Last Scraped | 2026-12-16 |
 
-## Current Job Listings (44)
+## Current Job Listings (43)
 
-_Generated: 2026-12-16T02:07:54.156Z_
+_Generated: 2026-12-16T16:57:38.327Z_
 
 ### Senior Software Developer (DotNet)
 
@@ -149,14 +149,6 @@ _Generated: 2026-12-16T02:07:54.156Z_
 - **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Lead-Software-Engineer_R0125706](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Lead-Software-Engineer_R0125706)
 - **Work Mode:** hybrid
 - **Location:** Bucharest, România
-- **Tags:** engineering
-- **Status:** scraped
-
-### Senior Devops Engineer
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Senior-Devops-Engineer_R0124414](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Senior-Devops-Engineer_R0124414)
-- **Work Mode:** hybrid
-- **Location:** România
 - **Tags:** engineering
 - **Status:** scraped
 
