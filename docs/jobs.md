@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, BLD IULIU MANIU, NR.6F, CLĂDIREA 6.1, ET.3-4 |
 | Website | [https://www.lseg.com](https://www.lseg.com) |
 | Careers | [https://www.lseg.com/en/careers](https://www.lseg.com/en/careers) |
-| Last Scraped | 2026-12-15 |
+| Last Scraped | 2026-12-16 |
 
-## Current Job Listings (45)
+## Current Job Listings (44)
 
-_Generated: 2026-12-15T01:13:05.190Z_
+_Generated: 2026-12-16T02:07:54.156Z_
 
 ### Senior Software Developer (DotNet)
 
@@ -150,14 +150,6 @@ _Generated: 2026-12-15T01:13:05.190Z_
 - **Work Mode:** hybrid
 - **Location:** Bucharest, România
 - **Tags:** engineering
-- **Status:** scraped
-
-### Specialist - AlphaDesk
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Cluj---21-Decembrie-1989-Boulevard/Specialist---AlphaDesk_R0125368](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Cluj---21-Decembrie-1989-Boulevard/Specialist---AlphaDesk_R0125368)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** operations
 - **Status:** scraped
 
 ### Senior Devops Engineer
