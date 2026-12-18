@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, BLD IULIU MANIU, NR.6F, CLĂDIREA 6.1, ET.3-4 |
 | Website | [https://www.lseg.com](https://www.lseg.com) |
 | Careers | [https://www.lseg.com/en/careers](https://www.lseg.com/en/careers) |
-| Last Scraped | 2026-12-17 |
+| Last Scraped | 2026-12-18 |
 
 ## Current Job Listings (44)
 
-_Generated: 2026-12-17T12:44:42.632Z_
+_Generated: 2026-12-18T12:22:30.186Z_
 
 ### Senior Software Developer (DotNet)
 
@@ -45,6 +45,22 @@ _Generated: 2026-12-17T12:44:42.632Z_
 - **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Oracle-Engineer_R0114160-1](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Oracle-Engineer_R0114160-1)
 - **Work Mode:** hybrid
 - **Location:** Bucharest, România
+- **Tags:** engineering
+- **Status:** scraped
+
+### Senior Vulnerability Management Engineer
+
+- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/United-Kingdom---Home-Based/Senior-Vulnerability-Management-Engineer_R0126358](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/United-Kingdom---Home-Based/Senior-Vulnerability-Management-Engineer_R0126358)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** engineering
+- **Status:** scraped
+
+### Senior Security Specialist – Penetration Testing
+
+- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/United-Kingdom---Home-Based/Senior-Security-Specialist---Penetration-Testing_R0126357](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/United-Kingdom---Home-Based/Senior-Security-Specialist---Penetration-Testing_R0126357)
+- **Work Mode:** hybrid
+- **Location:** România
 - **Tags:** engineering
 - **Status:** scraped
 
@@ -182,22 +198,6 @@ _Generated: 2026-12-17T12:44:42.632Z_
 - **Work Mode:** hybrid
 - **Location:** Bucharest, România
 - **Tags:** people
-- **Status:** scraped
-
-### Senior Vulnerability Management Engineer
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/United-Kingdom---Home-Based/Senior-Vulnerability-Management-Engineer_R0122059](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/United-Kingdom---Home-Based/Senior-Vulnerability-Management-Engineer_R0122059)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** engineering
-- **Status:** scraped
-
-### Senior Security Specialist – Penetration Testing
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/United-Kingdom---Home-Based/Senior-Security-Specialist---Penetration-Testing_R0122063](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/United-Kingdom---Home-Based/Senior-Security-Specialist---Penetration-Testing_R0122063)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** engineering
 - **Status:** scraped
 
 ### Senior Analyst, Cyber Strategy
