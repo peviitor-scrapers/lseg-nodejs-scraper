@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, BLD IULIU MANIU, NR.6F, CLĂDIREA 6.1, ET.3-4 |
 | Website | [https://www.lseg.com](https://www.lseg.com) |
 | Careers | [https://www.lseg.com/en/careers](https://www.lseg.com/en/careers) |
-| Last Scraped | 2026-12-18 |
+| Last Scraped | 2026-12-19 |
 
-## Current Job Listings (44)
+## Current Job Listings (45)
 
-_Generated: 2026-12-18T12:22:30.186Z_
+_Generated: 2026-12-19T11:46:27.478Z_
 
 ### Senior Software Developer (DotNet)
 
@@ -46,6 +46,14 @@ _Generated: 2026-12-18T12:22:30.186Z_
 - **Work Mode:** hybrid
 - **Location:** Bucharest, România
 - **Tags:** engineering
+- **Status:** scraped
+
+### Specialist - AlphaDesk
+
+- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Cluj---21-Decembrie-1989-Boulevard/Specialist---AlphaDesk_R0125368](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Cluj---21-Decembrie-1989-Boulevard/Specialist---AlphaDesk_R0125368)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** operations
 - **Status:** scraped
 
 ### Senior Vulnerability Management Engineer
