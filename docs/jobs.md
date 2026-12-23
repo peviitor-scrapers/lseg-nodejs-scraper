@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, BLD IULIU MANIU, NR.6F, CLĂDIREA 6.1, ET.3-4 |
 | Website | [https://www.lseg.com](https://www.lseg.com) |
 | Careers | [https://www.lseg.com/en/careers](https://www.lseg.com/en/careers) |
-| Last Scraped | 2026-12-22 |
+| Last Scraped | 2026-12-23 |
 
-## Current Job Listings (45)
+## Current Job Listings (44)
 
-_Generated: 2026-12-22T13:47:10.051Z_
+_Generated: 2026-12-23T13:29:17.917Z_
 
 ### Senior Software Developer (DotNet)
 
@@ -67,14 +67,6 @@ _Generated: 2026-12-22T13:47:10.051Z_
 ### Senior Security Specialist – Penetration Testing
 
 - **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/United-Kingdom---Home-Based/Senior-Security-Specialist---Penetration-Testing_R0126357](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/United-Kingdom---Home-Based/Senior-Security-Specialist---Penetration-Testing_R0126357)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** engineering
-- **Status:** scraped
-
-### Senior Quality Assurance Engineer
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Quality-Assurance-Engineer_R0124368](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Quality-Assurance-Engineer_R0124368)
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** engineering
