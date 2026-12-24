@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, BLD IULIU MANIU, NR.6F, CLĂDIREA 6.1, ET.3-4 |
 | Website | [https://www.lseg.com](https://www.lseg.com) |
 | Careers | [https://www.lseg.com/en/careers](https://www.lseg.com/en/careers) |
-| Last Scraped | 2026-12-23 |
+| Last Scraped | 2026-12-24 |
 
 ## Current Job Listings (44)
 
-_Generated: 2026-12-23T13:29:17.917Z_
+_Generated: 2026-12-24T13:36:30.518Z_
 
 ### Senior Software Developer (DotNet)
 
