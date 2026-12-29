@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, BLD IULIU MANIU, NR.6F, CLĂDIREA 6.1, ET.3-4 |
 | Website | [https://www.lseg.com](https://www.lseg.com) |
 | Careers | [https://www.lseg.com/en/careers](https://www.lseg.com/en/careers) |
-| Last Scraped | 2026-12-28 |
+| Last Scraped | 2026-12-29 |
 
-## Current Job Listings (45)
+## Current Job Listings (44)
 
-_Generated: 2026-12-28T16:03:35.753Z_
+_Generated: 2026-12-29T14:49:34.901Z_
 
 ### Senior Software Developer (DotNet)
 
@@ -246,14 +246,6 @@ _Generated: 2026-12-28T16:03:35.753Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** finance
-- **Status:** scraped
-
-### Lead Software & Platform Engineer
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Lead-Software-Engineer_R0124068](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Lead-Software-Engineer_R0124068)
-- **Work Mode:** hybrid
-- **Location:** Bucharest, România
-- **Tags:** engineering
 - **Status:** scraped
 
 ### Senior Software & Platform Engineer
