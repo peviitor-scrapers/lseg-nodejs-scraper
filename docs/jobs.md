@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, BLD IULIU MANIU, NR.6F, CLĂDIREA 6.1, ET.3-4 |
 | Website | [https://www.lseg.com](https://www.lseg.com) |
 | Careers | [https://www.lseg.com/en/careers](https://www.lseg.com/en/careers) |
-| Last Scraped | 2026-12-29 |
+| Last Scraped | 2026-12-30 |
 
 ## Current Job Listings (44)
 
-_Generated: 2026-12-29T14:49:34.901Z_
+_Generated: 2026-12-30T13:57:20.683Z_
 
 ### Senior Software Developer (DotNet)
 
@@ -48,6 +48,14 @@ _Generated: 2026-12-29T14:49:34.901Z_
 - **Tags:** engineering
 - **Status:** scraped
 
+### Senior Penetration Tester – Offensive Security Automation & AI
+
+- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/United-Kingdom---Home-Based/Senior-Security-Specialist---Penetration-Testing_R0126357](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/United-Kingdom---Home-Based/Senior-Security-Specialist---Penetration-Testing_R0126357)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** engineering
+- **Status:** scraped
+
 ### Senior Software Engineer (Java Full Stack)
 
 - **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Software-Engineer--Java-Full-Stack-_R0125767-1](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/Bucharest-Romania/Senior-Software-Engineer--Java-Full-Stack-_R0125767-1)
@@ -75,14 +83,6 @@ _Generated: 2026-12-29T14:49:34.901Z_
 ### Senior Vulnerability Management Engineer
 
 - **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/United-Kingdom---Home-Based/Senior-Vulnerability-Management-Engineer_R0126358](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/United-Kingdom---Home-Based/Senior-Vulnerability-Management-Engineer_R0126358)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** engineering
-- **Status:** scraped
-
-### Senior Security Specialist – Penetration Testing
-
-- **URL:** [https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/United-Kingdom---Home-Based/Senior-Security-Specialist---Penetration-Testing_R0126357](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/United-Kingdom---Home-Based/Senior-Security-Specialist---Penetration-Testing_R0126357)
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** engineering
